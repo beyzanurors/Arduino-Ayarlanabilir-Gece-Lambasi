@@ -46,7 +46,7 @@ Proje Tinkercad ortamında tasarlanmış ve simülasyon üzerinde test edilmişt
 
 ## Proje Görseli
 
-![Ayarlanabilir Gece Lambası Devresi](images/devre_seması.png)
+![Ayarlanabilir Gece Lambası Devresi](devre_seması.png)
 
 ## Proje Dosyaları
 
